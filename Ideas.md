@@ -1,0 +1,2 @@
+1. https://www.kaggle.com/mithrillion/fixing-conflicts-in-the-geonetwork-attributes
+Nice kernel for geoNetwork cleaning. His conclusion: "We have now determined that the country attribute group can be determined from country alone, and the city attribute group can be determined by city + region"
